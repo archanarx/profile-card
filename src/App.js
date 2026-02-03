@@ -2,9 +2,11 @@ import React from "react";
 import profileImage from "./images/profile.jpg";
 
 function App() {
+  // Variables
   const name= "Archana";
   const description = "I am a beginner learning React and building simple projects.";
 
+  // Internal CSS (JavaScript object)
   const cardStyle = {
     border: "2px solid #ccc",
     padding: "20px",
